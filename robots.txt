@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alobad-store.github.io/sitemap.xml
